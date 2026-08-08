@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DOM Manipulation - Day 1</title>
+</head>
+
+<body>
+
+
+    <h1>This is Heading</h1>
+
+    <p id="para1" style="color: red;">
+        This is Paragraph 1
+    </p>
+
+    <p>This is Paragraph 2</p>
+
+    <a href="https://excalidraw.com/" target="_blank">
+        Click here to open Notes
+    </a>
+
+    <br><br>
+
+    <button id="clrChange">
+        Change Paragraph Color
+    </button>
+
+    <script>
+
+
+
+        console.log(document);
+
+        console.dir(document);
+
+
+
+        console.log(document.head);
+        console.log(document.body);
+        console.log(document.title);
+
+
+
+        const paragraphs = document.getElementsByTagName("p");
+        console.log("All Paragraphs:", paragraphs);
+
+
+        const para1 = document.getElementById("para1");
+        console.log("Paragraph with ID:", para1);
+
+
+
+        para1.style.color = "pink";
+
+
+
+        const btn = document.getElementById("clrChange");
+        console.log("Button:", btn);
+
+
+        function changeColor() {
+            para1.style.color = "blue";
+        }
+
+        btn.addEventListener("click", changeColor);
+
+    </script>
+
+</body>
+
+</html>
